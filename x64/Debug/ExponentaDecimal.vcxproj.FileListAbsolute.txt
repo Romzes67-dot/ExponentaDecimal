@@ -1,0 +1,3 @@
+C:\Users\Roman\source\repos\ExponentaDecimal\ExponentaDecimal\x64\Debug\ExponentaDecimal.vcxproj.AssemblyReference.cache
+C:\Users\Roman\source\repos\ExponentaDecimal\ExponentaDecimal\x64\Debug\ExponentaDecimal.MyForm.resources
+C:\Users\Roman\source\repos\ExponentaDecimal\ExponentaDecimal\x64\Debug\ExponentaDecimal.vcxproj.GenerateResource.cache
